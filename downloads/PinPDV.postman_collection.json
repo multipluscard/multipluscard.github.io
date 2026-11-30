@@ -47,12 +47,12 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "{{baseUrl}}/pinpdv",
+              "raw": "{{baseUrl}}/dispositivo",
               "host": [
                 "{{baseUrl}}"
               ],
               "path": [
-                "pinpdv"
+                "dispositivo"
               ]
             },
             "description": "Lista os Smart POS vinculados à conta. O `id` retornado é o `PinPdvId` usado no cadastro de vendas.\n\n📖 Documentação: https://docs.multipluscard.com.br/pt/documentacao/pinpdv/primeiros-passos/"
