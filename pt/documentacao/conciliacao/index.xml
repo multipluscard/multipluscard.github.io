@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Conciliação on Multiplus Card [Docs]</title><link>https://docs.multipluscard.com.br/pt/documentacao/conciliacao/</link><description>Recent content in Conciliação on Multiplus Card [Docs]</description><generator>Hugo</generator><language>pt</language><copyright>Copyright (c) 2025 Multiplus Card</copyright><lastBuildDate>Thu, 08 May 2025 08:54:32 -0300</lastBuildDate><atom:link href="https://docs.multipluscard.com.br/pt/documentacao/conciliacao/index.xml" rel="self" type="application/rss+xml"/><item><title>Introdução</title><link>https://docs.multipluscard.com.br/pt/documentacao/conciliacao/introducao/</link><pubDate>Thu, 08 May 2025 08:54:32 -0300</pubDate><guid>https://docs.multipluscard.com.br/pt/documentacao/conciliacao/introducao/</guid><description>&lt;p>Esta API disponibiliza acesso ao processo de Pré-conciliação, etapa preliminar à conciliação financeira. A Pré-conciliação realiza o provisionamento das vendas com base em regras e parâmetros previamente configurados no sistema.&lt;/p></description></item><item><title>Autenticação</title><link>https://docs.multipluscard.com.br/pt/documentacao/conciliacao/autenticacao/</link><pubDate>Thu, 08 May 2025 08:54:32 -0300</pubDate><guid>https://docs.multipluscard.com.br/pt/documentacao/conciliacao/autenticacao/</guid><description>&lt;p>O acesso aos recursos da API requer um Token de Longa Duração &lt;a href="https://docs.multipluscard.com.br/pt/documentacao/autenticacao/autenticacao/#token-de-longa-dura%c3%a7%c3%a3o">(Token LD)&lt;/a>, previamente gerado no Portal do Representante da Multiplus Card, na seção Tokens de acesso.&lt;/p></description></item><item><title>Conciliação</title><link>https://docs.multipluscard.com.br/pt/documentacao/conciliacao/conciliacao/</link><pubDate>Thu, 08 May 2025 08:54:32 -0300</pubDate><guid>https://docs.multipluscard.com.br/pt/documentacao/conciliacao/conciliacao/</guid><description>&lt;p>A Conciliação e Pré-Conciliação compartilham alguns enpoints, nestes estarão identificados o parâmetro necessário para obter a informação desejada.&lt;/p>
+&lt;h2 id="resumo---conciliaçãopré-conciliação">Resumo - Conciliação/Pré-Conciliação&lt;/h2>
+&lt;p>Parametros da requisição:&lt;/p></description></item><item><title>Histórico de Revisões</title><link>https://docs.multipluscard.com.br/pt/documentacao/conciliacao/historicorevisoes/</link><pubDate>Thu, 08 May 2025 08:54:32 -0300</pubDate><guid>https://docs.multipluscard.com.br/pt/documentacao/conciliacao/historicorevisoes/</guid><description>&lt;p>&lt;strong>07/10/2026&lt;/strong>&lt;/p>
+&lt;div class="callout callout-note d-flex flex-row mt-4 mb-4 pt-4 pe-4 pb-2 ps-3">
+ 
+ &lt;div class="callout-content">
+ 
+ &lt;div class="callout-body">
+ &lt;p>&lt;strong>Detalhes:&lt;/strong>&lt;/p>
+&lt;ul>
+&lt;li>Atualizada a documentação do processo de autenticação para contemplar o novo fluxo com autenticação em dois fatores (2FA).&lt;/li>
+&lt;/ul>
+
+ &lt;/div>
+ &lt;/div>
+&lt;/div>
+
+&lt;p>&lt;strong>22/07/2025&lt;/strong>&lt;/p></description></item></channel></rss>
